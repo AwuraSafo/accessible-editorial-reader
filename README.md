@@ -2,7 +2,7 @@
 
 A lightweight, low-cognitive-load digital publication reader built with semantic HTML5, CSS3, and vanilla JavaScript. Designed around human-computer interaction (HCI) and web accessibility standards, the application provides live keyword search, category filtering, automatic reading-time calculation, and user-controlled typography and high-contrast settings.
 
-**Live Demo:** **Live Demo:** https://github.io
+**Live Demo:** https://awurasafo.github.io/accessible-editorial-reader/
 
 ---
 
@@ -12,7 +12,7 @@ Run the reader locally in under one minute with zero build tools or external dep
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/AwuraSafo/accessible-editorial-reader.git
    ```
 2. **Navigate into the project folder:**
    ```bash
