@@ -2,7 +2,7 @@
 
 A lightweight, low-cognitive-load digital publication reader built with semantic HTML5, CSS3, and vanilla JavaScript. Designed around human-computer interaction (HCI) and web accessibility standards, the application provides live keyword search, category filtering, automatic reading-time calculation, and user-controlled typography and high-contrast settings.
 
-**Live Demo:** https://github.io
+**Live Demo:** **Live Demo:** https://github.io
 
 ---
 
