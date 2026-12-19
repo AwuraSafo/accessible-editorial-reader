@@ -46,7 +46,7 @@ Run the reader locally in under one minute with zero build tools or external dep
      ]
    }
    ```
-3. Save `app.js` and refresh the browser—the reading-time estimate and total article counter update automatically.
+3. Save `app.js` and refresh the browser, the reading-time estimate and total article counter update automatically.
 
 ### How to Add a New Category Filter
 1. In `index.html`, add a new `<button>` inside `.category-pills` with a matching `data-category` attribute:
